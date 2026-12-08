@@ -18,7 +18,7 @@
       "Testing suggests Google's AI Overviews tell millions lies per hour"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037100"
+    "discovered_at": "2026-12-08T18:11:19.663432"
   },
   {
     "domain": "theguardian.com",
@@ -39,7 +39,7 @@
       "Google AI Overviews cite YouTube more than any medical site for health queries"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037116"
+    "discovered_at": "2026-12-08T18:11:19.663448"
   },
   {
     "domain": "aivojournal.org",
@@ -59,7 +59,27 @@
       "New benchmark shows ChatGPT and Gemini favor challengers over legacy brands"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037153"
+    "discovered_at": "2026-12-08T18:11:19.663485"
+  },
+  {
+    "domain": "arxiv.org",
+    "mention_count": 9,
+    "first_seen": "2025-03-19",
+    "last_seen": "2025-09-14",
+    "source_types": [
+      "unknown"
+    ],
+    "geo_relevant": true,
+    "sample_urls": [
+      "https://arxiv.org/abs/2509.08919",
+      "https://arxiv.org/abs/2502.00415"
+    ],
+    "contexts": [
+      "Generative Engine Optimization: How to Dominate AI Search",
+      "MarketSenseAI 2.0: Enhancing Stock Analysis Through LLM Agents"
+    ],
+    "status": "approved",
+    "discovered_at": "2026-12-08T18:11:19.663490"
   },
   {
     "domain": "seroundtable.com",
@@ -79,7 +99,7 @@
       "Many Searchers Want to Turn Off Google AI Overviews"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037173"
+    "discovered_at": "2026-12-08T18:11:19.663508"
   },
   {
     "domain": "propensia.ai",
@@ -99,7 +119,7 @@
       "Generative Engine Optimization (SEO for LLMs)"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037176"
+    "discovered_at": "2026-12-08T18:11:19.663510"
   },
   {
     "domain": "blog.google",
@@ -119,7 +139,7 @@
       "AI Overviews: About last week"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037192"
+    "discovered_at": "2026-12-08T18:11:19.663527"
   },
   {
     "domain": "businessinsider.com",
@@ -137,7 +157,7 @@
       "Reddit's traffic is down 13%, partly thanks to AI Overviews"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037076"
+    "discovered_at": "2026-12-08T18:11:19.663407"
   },
   {
     "domain": "lumi-geo.pages.dev",
@@ -155,7 +175,7 @@
       "The easiest Chrome extension to fix your GEO and SEO"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037087"
+    "discovered_at": "2026-12-08T18:11:19.663419"
   },
   {
     "domain": "noniner.io",
@@ -173,7 +193,7 @@
       "In 23 of 24 categories, AI answer engines recommend one brand in every query"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037089"
+    "discovered_at": "2026-12-08T18:11:19.663421"
   },
   {
     "domain": "reuters.com",
@@ -191,7 +211,7 @@
       "US judge dismisses Chegg, Penske antitrust suits over Google AI Overviews"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037091"
+    "discovered_at": "2026-12-08T18:11:19.663423"
   },
   {
     "domain": "ebsite-auditor.io",
@@ -209,7 +229,7 @@
       "Show HN: Website Auditor –> Test your brand's AI visibility, get growth plan"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037093"
+    "discovered_at": "2026-12-08T18:11:19.663424"
   },
   {
     "domain": "app.geosurge.ai",
@@ -227,7 +247,7 @@
       "Show HN: AI Brand Visibility for Free Forever"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037095"
+    "discovered_at": "2026-12-08T18:11:19.663426"
   },
   {
     "domain": "tributly.io",
@@ -245,7 +265,7 @@
       "SEO/GEO for a new product in 2026"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037097"
+    "discovered_at": "2026-12-08T18:11:19.663428"
   },
   {
     "domain": "aivisibility.pro",
@@ -263,7 +283,7 @@
       "Show HN: AI Visibility: Check whether ChatGPT/Claude/Gemini recommend your brand"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037098"
+    "discovered_at": "2026-12-08T18:11:19.663430"
   },
   {
     "domain": "ai-visibility.pro",
@@ -281,7 +301,7 @@
       "Show HN: Free AI Visibility Audit Tool& Agent"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037102"
+    "discovered_at": "2026-12-08T18:11:19.663433"
   },
   {
     "domain": "pastebin.com",
@@ -299,7 +319,7 @@
       "System prompt to defend against \"Project 545\" Generative Engine Optimization"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037104"
+    "discovered_at": "2026-12-08T18:11:19.663435"
   },
   {
     "domain": "rankpad.app",
@@ -317,7 +337,7 @@
       "Rankpad – AI Visibility Tracking for Brands"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037105"
+    "discovered_at": "2026-12-08T18:11:19.663437"
   },
   {
     "domain": "hedge-ops.com",
@@ -335,7 +355,7 @@
       "AEO: Getting Started"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037107"
+    "discovered_at": "2026-12-08T18:11:19.663439"
   },
   {
     "domain": "the-decoder.com",
@@ -353,7 +373,7 @@
       "German ruling declares Google liable for false answers in AI Overviews"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037109"
+    "discovered_at": "2026-12-08T18:11:19.663441"
   },
   {
     "domain": "agentpatterns.ai",
@@ -371,7 +391,7 @@
       "Generative Engine Optimization"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037110"
+    "discovered_at": "2026-12-08T18:11:19.663442"
   },
   {
     "domain": "localpicks.ai",
@@ -389,7 +409,7 @@
       "Local USA Small Business AEO / Geo / SEO"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037112"
+    "discovered_at": "2026-12-08T18:11:19.663443"
   },
   {
     "domain": "developers.google.com",
@@ -407,7 +427,7 @@
       "Google says generative AI visibility is still SEO"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037113"
+    "discovered_at": "2026-12-08T18:11:19.663445"
   },
   {
     "domain": "chatbenchmark.com",
@@ -425,7 +445,7 @@
       "AI Search Visibility: The Practical Guide to Generative Engine Optimization"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037115"
+    "discovered_at": "2026-12-08T18:11:19.663447"
   },
   {
     "domain": "nypost.com",
@@ -443,7 +463,7 @@
       "Google's AI Overviews spew false answers per hour, bombshell study reveals"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037118"
+    "discovered_at": "2026-12-08T18:11:19.663450"
   },
   {
     "domain": "virtualuncle.com",
@@ -461,7 +481,7 @@
       "Reddit is the #1 most cited source across every major AI search platform"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037120"
+    "discovered_at": "2026-12-08T18:11:19.663451"
   },
   {
     "domain": "mapledeploy.ca",
@@ -479,7 +499,7 @@
       "An experimental guide to Answer Engine Optimization"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037122"
+    "discovered_at": "2026-12-08T18:11:19.663453"
   },
   {
     "domain": "juliasolorzano.com",
@@ -497,7 +517,7 @@
       "Answer Engine Optimization"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037123"
+    "discovered_at": "2026-12-08T18:11:19.663455"
   },
   {
     "domain": "xeolint.com",
@@ -515,7 +535,7 @@
       "CLI linter for GEO and SEO discoverability"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037125"
+    "discovered_at": "2026-12-08T18:11:19.663456"
   },
   {
     "domain": "argeo.ai",
@@ -533,7 +553,7 @@
       "Show HN: Argeo – AI Visibility and Generative Engine Optimization (Geo) Advisory"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037126"
+    "discovered_at": "2026-12-08T18:11:19.663458"
   },
   {
     "domain": "potatometer.com",
@@ -551,7 +571,7 @@
       "Show HN: Potatometer – Check how visible your website is to AI search (GEO)"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037128"
+    "discovered_at": "2026-12-08T18:11:19.663460"
   },
   {
     "domain": "superamped.com",
@@ -569,7 +589,7 @@
       "The founder's guide to AI search engine optimization"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037130"
+    "discovered_at": "2026-12-08T18:11:19.663461"
   },
   {
     "domain": "tryhikoo.com",
@@ -587,7 +607,7 @@
       "Show HN: Hikoo – Track and optimize how AI search engines talk about your brand"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037132"
+    "discovered_at": "2026-12-08T18:11:19.663463"
   },
   {
     "domain": "dashboard.georankers.co",
@@ -605,7 +625,7 @@
       "Show HN: GeoRankers – See how AI models like ChatGPT describe your SaaS"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037133"
+    "discovered_at": "2026-12-08T18:11:19.663464"
   },
   {
     "domain": "valarmorghulis.io",
@@ -623,7 +643,7 @@
       "Geo Is Not the Next Generation of SEO"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037135"
+    "discovered_at": "2026-12-08T18:11:19.663466"
   },
   {
     "domain": "opc.dev",
@@ -641,7 +661,7 @@
       "Show HN: OPC Skills – 9 AI agent skills for solopreneurs (Claude Code, Cursor)"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037136"
+    "discovered_at": "2026-12-08T18:11:19.663468"
   },
   {
     "domain": "blog.vect.pro",
@@ -659,7 +679,7 @@
       "Generative Engine Optimization (Geo): A Blueprint for Ranking in AI Search"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037138"
+    "discovered_at": "2026-12-08T18:11:19.663470"
   },
   {
     "domain": "geonimo.com",
@@ -677,7 +697,7 @@
       "Geonimo – AI Geo/SEO Agent"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037140"
+    "discovered_at": "2026-12-08T18:11:19.663471"
   },
   {
     "domain": "amplift.ai",
@@ -695,7 +715,7 @@
       "Show HN: Amplift – AI agent for influencer marketing, GEO, and social listening"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037141"
+    "discovered_at": "2026-12-08T18:11:19.663473"
   },
   {
     "domain": "trakkr.ai",
@@ -713,7 +733,7 @@
       "Show HN: Searchable AI visibility index (15k+ brands, 500 industries)"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037143"
+    "discovered_at": "2026-12-08T18:11:19.663474"
   },
   {
     "domain": "ai-robots-txt.franzai.com",
@@ -731,7 +751,7 @@
       "Show HN: Geo / AI SEO Robots.txt Audit Tool"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037144"
+    "discovered_at": "2026-12-08T18:11:19.663476"
   },
   {
     "domain": "tryrankly.com",
@@ -749,7 +769,7 @@
       "Show HN: Rankly – The only AEO platform to track AI visibility and conversions"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037146"
+    "discovered_at": "2026-12-08T18:11:19.663477"
   },
   {
     "domain": "amplitude.com",
@@ -767,7 +787,7 @@
       "Show HN: Free Geo (SEO for LLM)"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037147"
+    "discovered_at": "2026-12-08T18:11:19.663479"
   },
   {
     "domain": "flufffilter.com",
@@ -785,7 +805,7 @@
       "Show HN: Content quality analysis that finds what SEO tools miss"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037148"
+    "discovered_at": "2026-12-08T18:11:19.663481"
   },
   {
     "domain": "amazon.com",
@@ -803,7 +823,7 @@
       "Show HN: Free Today) eBook: AI Search Engine Optimization Guide"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037150"
+    "discovered_at": "2026-12-08T18:11:19.663482"
   },
   {
     "domain": "ired.com",
@@ -821,7 +841,7 @@
       "Forget SEO. Welcome to the World of Generative Engine Optimization"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037151"
+    "discovered_at": "2026-12-08T18:11:19.663484"
   },
   {
     "domain": "geofast.me",
@@ -839,7 +859,7 @@
       "Show HN: We Built a Tool for Geo (Generative Engine Optimization)"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037154"
+    "discovered_at": "2026-12-08T18:11:19.663487"
   },
   {
     "domain": "juicylinks.ai",
@@ -857,25 +877,7 @@
       "Geo – Generative Engine Optimization for LLM Discovery (Juicylinks.ai)"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037156"
-  },
-  {
-    "domain": "arxiv.org",
-    "mention_count": 9,
-    "first_seen": "2025-09-14",
-    "last_seen": "2025-09-14",
-    "source_types": [
-      "unknown"
-    ],
-    "geo_relevant": true,
-    "sample_urls": [
-      "https://arxiv.org/abs/2509.08919"
-    ],
-    "contexts": [
-      "Generative Engine Optimization: How to Dominate AI Search"
-    ],
-    "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037157"
+    "discovered_at": "2026-12-08T18:11:19.663488"
   },
   {
     "domain": "bsky.app",
@@ -893,7 +895,7 @@
       "Google AI Overview made up an elaborate story about me"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037159"
+    "discovered_at": "2026-12-08T18:11:19.663492"
   },
   {
     "domain": "reachllm.com",
@@ -911,7 +913,7 @@
       "Show HN: ReachLLM to track, analyze and improve AI Search visibility"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037160"
+    "discovered_at": "2026-12-08T18:11:19.663493"
   },
   {
     "domain": "betteraeo.com",
@@ -929,7 +931,7 @@
       "Show HN: BetterAEO – Measure AI search readiness and get AI recommendations"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037161"
+    "discovered_at": "2026-12-08T18:11:19.663495"
   },
   {
     "domain": "geostandard.org",
@@ -947,7 +949,7 @@
       "We archived the GEO Standard – AIVO now defines AI search optimization"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037163"
+    "discovered_at": "2026-12-08T18:11:19.663496"
   },
   {
     "domain": "acrobat.adobe.com",
@@ -965,7 +967,7 @@
       "Show HN: AIVO Standard v2.2, a framework for multimodal AI visibility"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037164"
+    "discovered_at": "2026-12-08T18:11:19.663498"
   },
   {
     "domain": "lauradecastro.substack.com",
@@ -983,7 +985,7 @@
       "AI Visibility 101: How Brands Can Build AI Trust"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037166"
+    "discovered_at": "2026-12-08T18:11:19.663500"
   },
   {
     "domain": "drive.google.com",
@@ -1001,7 +1003,7 @@
       "Show HN: Beginner's Guide to Answer Engine Optimization – The Future of Search?"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037167"
+    "discovered_at": "2026-12-08T18:11:19.663501"
   },
   {
     "domain": "conductor.build",
@@ -1019,7 +1021,7 @@
       "Show HN: Conductor, a Mac app that lets you run a bunch of Claude Codes at once"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037169"
+    "discovered_at": "2026-12-08T18:11:19.663503"
   },
   {
     "domain": "mentiondesk.com",
@@ -1037,7 +1039,7 @@
       "Show HN: I built an Answer Engine Optimization tool to boost brand AI visibility"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037170"
+    "discovered_at": "2026-12-08T18:11:19.663505"
   },
   {
     "domain": "geogen.io",
@@ -1055,7 +1057,7 @@
       "Generative Engine Optimization Platform Launch"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037172"
+    "discovered_at": "2026-12-08T18:11:19.663506"
   },
   {
     "domain": "seoreviewtools.com",
@@ -1073,7 +1075,7 @@
       "Create: AI Brand Visibility Report [Free Tool]"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037174"
+    "discovered_at": "2026-12-08T18:11:19.663509"
   },
   {
     "domain": "geneo.app",
@@ -1091,7 +1093,7 @@
       "Show HN: Geneo – Track your brand visibility across AI search"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037178"
+    "discovered_at": "2026-12-08T18:11:19.663512"
   },
   {
     "domain": "guptadeepak.com",
@@ -1109,7 +1111,7 @@
       "From Traditional SEO to AI-Driven Answer Engine Optimization in B2B SaaS"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037179"
+    "discovered_at": "2026-12-08T18:11:19.663513"
   },
   {
     "domain": "linrush.com",
@@ -1127,7 +1129,7 @@
       "Show HN: I'm Building Ahrefs for AI Search Results"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037180"
+    "discovered_at": "2026-12-08T18:11:19.663515"
   },
   {
     "domain": "apimagic.ai",
@@ -1145,7 +1147,7 @@
       "How does GEO (SEO for AI) work?"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037182"
+    "discovered_at": "2026-12-08T18:11:19.663516"
   },
   {
     "domain": "a16z.com",
@@ -1163,7 +1165,7 @@
       "How Generative Engine Optimization (GEO) rewrites the rules of search"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037183"
+    "discovered_at": "2026-12-08T18:11:19.663517"
   },
   {
     "domain": "ignorance.ai",
@@ -1181,7 +1183,7 @@
       "SEO for AI: A Look at Generative Engine Optimization"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037185"
+    "discovered_at": "2026-12-08T18:11:19.663519"
   },
   {
     "domain": "ordsandmoneyinmachines.substack.com",
@@ -1199,7 +1201,7 @@
       "LLMs as Answer Engines and SEO: There's Only So Many 'Right' Answers"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037186"
+    "discovered_at": "2026-12-08T18:11:19.663520"
   },
   {
     "domain": "ahrefs.com",
@@ -1217,7 +1219,7 @@
       "AI Overviews Reduce Clicks by 34.5%"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037188"
+    "discovered_at": "2026-12-08T18:11:19.663522"
   },
   {
     "domain": "bloomberg.com",
@@ -1235,7 +1237,7 @@
       "Publishers say traffic to their sites has plummeted due to Google AI Overviews"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037189"
+    "discovered_at": "2026-12-08T18:11:19.663523"
   },
   {
     "domain": "mbcrosier.com",
@@ -1253,7 +1255,7 @@
       "AI Search Optimization"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037191"
+    "discovered_at": "2026-12-08T18:11:19.663525"
   },
   {
     "domain": "quickchat.ai",
@@ -1271,7 +1273,7 @@
       "Generative Search Optimization: How to Rank Higher in ChatGPT?"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037194"
+    "discovered_at": "2026-12-08T18:11:19.663528"
   },
   {
     "domain": "fuckingsearch.com",
@@ -1289,7 +1291,7 @@
       "Show HN: Fuckingsearch.com, search Google without AI Overviews"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037195"
+    "discovered_at": "2026-12-08T18:11:19.663530"
   },
   {
     "domain": "answerengineoptimization.com",
@@ -1307,7 +1309,7 @@
       "Answer Engine Optimization (AEO) – The Next Evolution of SEO?"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037197"
+    "discovered_at": "2026-12-08T18:11:19.663531"
   },
   {
     "domain": "gamegame.ai",
@@ -1325,7 +1327,7 @@
       "Show HN: GameGame – an LLM to resolve conflicts in board games"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037198"
+    "discovered_at": "2026-12-08T18:11:19.663533"
   },
   {
     "domain": "tenbluelinks.org",
@@ -1343,7 +1345,7 @@
       "How to Turn Off AI Overview in Google and Set \"Web\" as Default"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037199"
+    "discovered_at": "2026-12-08T18:11:19.663534"
   },
   {
     "domain": "support.google.com",
@@ -1361,7 +1363,7 @@
       "How to Turn Off AI Overviews When Searching"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037201"
+    "discovered_at": "2026-12-08T18:11:19.663535"
   },
   {
     "domain": "tomshardware.com",
@@ -1379,7 +1381,7 @@
       "Bye Bye, AI: How to block Google's AI overviews and just get search results"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037202"
+    "discovered_at": "2026-12-08T18:11:19.663537"
   },
   {
     "domain": "theverge.com",
@@ -1397,7 +1399,7 @@
       "Google is overhauling search results with AI overviews and Gemini organization"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037204"
+    "discovered_at": "2026-12-08T18:11:19.663538"
   },
   {
     "domain": "techcrunch.com",
@@ -1415,7 +1417,7 @@
       "SEO tool Ahrefs invests $60M in building creator-friendly search engine, ‘Yep’"
     ],
     "status": "approved",
-    "discovered_at": "2026-12-08T01:47:16.037263"
+    "discovered_at": "2026-12-08T18:11:19.663542"
   },
   {
     "domain": "heartbeat.fritz.ai",
@@ -1433,7 +1435,7 @@
       "Tech blogging best practices: SEO and sharing"
     ],
     "status": "suggested",
-    "discovered_at": "2026-12-08T01:47:16.037264"
+    "discovered_at": "2026-12-08T18:11:19.663543"
   },
   {
     "domain": "domaingang.com",
