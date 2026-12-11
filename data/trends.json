@@ -1,12 +1,36 @@
 {
   "weeks": [
+    "2007-W43",
+    "2009-W26",
+    "2009-W31",
+    "2009-W42",
+    "2009-W45",
+    "2009-W48",
     "2013-W06",
-    "2013-W25",
+    "2013-W28",
+    "2013-W30",
     "2013-W42",
     "2013-W44",
     "2013-W46",
     "2013-W47",
     "2013-W50",
+    "2013-W52",
+    "2014-W04",
+    "2014-W13",
+    "2014-W18",
+    "2014-W25",
+    "2014-W33",
+    "2014-W34",
+    "2014-W36",
+    "2014-W38",
+    "2014-W47",
+    "2014-W50",
+    "2014-W51",
+    "2014-W52",
+    "2015-W06",
+    "2015-W10",
+    "2015-W11",
+    "2015-W13",
     "2015-W24",
     "2015-W29",
     "2019-W05",
@@ -46,7 +70,6 @@
     "2025-W07",
     "2025-W08",
     "2025-W10",
-    "2025-W12",
     "2025-W13",
     "2025-W15",
     "2025-W16",
@@ -201,7 +224,7 @@
         },
         {
           "week": "2026-W40",
-          "count": 1
+          "count": 0
         },
         {
           "week": "2026-W41",
@@ -402,7 +425,7 @@
         },
         {
           "week": "2026-W49",
-          "count": 1
+          "count": 0
         },
         {
           "week": "2026-W50",
@@ -410,8 +433,8 @@
         }
       ],
       "latest_count": 1,
-      "delta_pct": 0.0,
-      "direction": "stable"
+      "delta_pct": 1,
+      "direction": "new"
     },
     "Peec AI": {
       "history": [
@@ -467,6 +490,61 @@
       "latest_count": 0,
       "delta_pct": 0,
       "direction": "flat"
+    },
+    "Scrunch": {
+      "history": [
+        {
+          "week": "2026-W39",
+          "count": 0
+        },
+        {
+          "week": "2026-W40",
+          "count": 0
+        },
+        {
+          "week": "2026-W41",
+          "count": 0
+        },
+        {
+          "week": "2026-W42",
+          "count": 0
+        },
+        {
+          "week": "2026-W43",
+          "count": 0
+        },
+        {
+          "week": "2026-W44",
+          "count": 0
+        },
+        {
+          "week": "2026-W45",
+          "count": 0
+        },
+        {
+          "week": "2026-W46",
+          "count": 0
+        },
+        {
+          "week": "2026-W47",
+          "count": 0
+        },
+        {
+          "week": "2026-W48",
+          "count": 0
+        },
+        {
+          "week": "2026-W49",
+          "count": 0
+        },
+        {
+          "week": "2026-W50",
+          "count": 1
+        }
+      ],
+      "latest_count": 1,
+      "delta_pct": 1,
+      "direction": "new"
     },
     "Semrush": {
       "history": [
@@ -571,12 +649,12 @@
         },
         {
           "week": "2026-W50",
-          "count": 0
+          "count": 1
         }
       ],
-      "latest_count": 0,
-      "delta_pct": 0,
-      "direction": "flat"
+      "latest_count": 1,
+      "delta_pct": 1,
+      "direction": "new"
     }
   },
   "signal_trends": {
@@ -604,7 +682,7 @@
         },
         {
           "week": "2026-W44",
-          "count": 1
+          "count": 0
         },
         {
           "week": "2026-W45",
@@ -659,7 +737,7 @@
         },
         {
           "week": "2026-W44",
-          "count": 1
+          "count": 0
         },
         {
           "week": "2026-W45",
@@ -810,7 +888,7 @@
         },
         {
           "week": "2026-W40",
-          "count": 2
+          "count": 1
         },
         {
           "week": "2026-W41",
@@ -846,15 +924,15 @@
         },
         {
           "week": "2026-W49",
-          "count": 2
+          "count": 1
         },
         {
           "week": "2026-W50",
-          "count": 3
+          "count": 5
         }
       ],
-      "latest_count": 3,
-      "delta_pct": 50.0,
+      "latest_count": 5,
+      "delta_pct": 400.0,
       "direction": "rising"
     },
     "complaint": {
@@ -881,11 +959,11 @@
         },
         {
           "week": "2026-W44",
-          "count": 1
+          "count": 0
         },
         {
           "week": "2026-W45",
-          "count": 0
+          "count": 1
         },
         {
           "week": "2026-W46",
@@ -905,12 +983,12 @@
         },
         {
           "week": "2026-W50",
-          "count": 2
+          "count": 1
         }
       ],
-      "latest_count": 2,
-      "delta_pct": 100.0,
-      "direction": "rising"
+      "latest_count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
     },
     "funding_news": {
       "history": [
@@ -979,7 +1057,7 @@
         },
         {
           "week": "2026-W41",
-          "count": 2
+          "count": 1
         },
         {
           "week": "2026-W42",
@@ -991,7 +1069,7 @@
         },
         {
           "week": "2026-W44",
-          "count": 1
+          "count": 0
         },
         {
           "week": "2026-W45",
@@ -999,7 +1077,7 @@
         },
         {
           "week": "2026-W46",
-          "count": 3
+          "count": 2
         },
         {
           "week": "2026-W47",
@@ -1015,11 +1093,11 @@
         },
         {
           "week": "2026-W50",
-          "count": 2
+          "count": 4
         }
       ],
-      "latest_count": 2,
-      "delta_pct": 100.0,
+      "latest_count": 4,
+      "delta_pct": 300.0,
       "direction": "rising"
     },
     "product_launch": {
@@ -1030,11 +1108,11 @@
         },
         {
           "week": "2026-W40",
-          "count": 1
+          "count": 2
         },
         {
           "week": "2026-W41",
-          "count": 6
+          "count": 5
         },
         {
           "week": "2026-W42",
@@ -1070,11 +1148,11 @@
         },
         {
           "week": "2026-W50",
-          "count": 5
+          "count": 3
         }
       ],
-      "latest_count": 5,
-      "delta_pct": 5,
+      "latest_count": 3,
+      "delta_pct": 3,
       "direction": "new"
     },
     "question": {
@@ -1135,13 +1213,55 @@
   },
   "volume_trend": [
     {
-      "week": "2013-W06",
+      "week": "2007-W43",
       "count": 1,
       "delta_pct": 1,
       "direction": "new"
     },
     {
-      "week": "2013-W25",
+      "week": "2009-W26",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2009-W31",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2009-W42",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2009-W45",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2009-W48",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2013-W06",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2013-W28",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2013-W30",
       "count": 1,
       "delta_pct": 0.0,
       "direction": "stable"
@@ -1177,10 +1297,112 @@
       "direction": "stable"
     },
     {
-      "week": "2015-W24",
+      "week": "2013-W52",
       "count": 1,
       "delta_pct": 0.0,
       "direction": "stable"
+    },
+    {
+      "week": "2014-W04",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2014-W13",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2014-W18",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2014-W25",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2014-W33",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2014-W34",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2014-W36",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2014-W38",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2014-W47",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2014-W50",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2014-W51",
+      "count": 2,
+      "delta_pct": 100.0,
+      "direction": "rising"
+    },
+    {
+      "week": "2014-W52",
+      "count": 1,
+      "delta_pct": -50.0,
+      "direction": "fading"
+    },
+    {
+      "week": "2015-W06",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2015-W10",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2015-W11",
+      "count": 1,
+      "delta_pct": 0.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2015-W13",
+      "count": 2,
+      "delta_pct": 100.0,
+      "direction": "rising"
+    },
+    {
+      "week": "2015-W24",
+      "count": 1,
+      "delta_pct": -50.0,
+      "direction": "fading"
     },
     {
       "week": "2015-W29",
@@ -1358,15 +1580,15 @@
     },
     {
       "week": "2024-W37",
-      "count": 1,
-      "delta_pct": 0.0,
-      "direction": "stable"
+      "count": 2,
+      "delta_pct": 100.0,
+      "direction": "rising"
     },
     {
       "week": "2024-W44",
       "count": 1,
-      "delta_pct": 0.0,
-      "direction": "stable"
+      "delta_pct": -50.0,
+      "direction": "fading"
     },
     {
       "week": "2024-W50",
@@ -1411,15 +1633,9 @@
       "direction": "rising"
     },
     {
-      "week": "2025-W12",
-      "count": 2,
-      "delta_pct": -33.3,
-      "direction": "fading"
-    },
-    {
       "week": "2025-W13",
       "count": 5,
-      "delta_pct": 150.0,
+      "delta_pct": 66.7,
       "direction": "rising"
     },
     {
@@ -1454,15 +1670,15 @@
     },
     {
       "week": "2025-W20",
-      "count": 3,
-      "delta_pct": 200.0,
+      "count": 2,
+      "delta_pct": 100.0,
       "direction": "rising"
     },
     {
       "week": "2025-W21",
       "count": 2,
-      "delta_pct": -33.3,
-      "direction": "fading"
+      "delta_pct": 0.0,
+      "direction": "stable"
     },
     {
       "week": "2025-W22",
@@ -1544,14 +1760,14 @@
     },
     {
       "week": "2025-W35",
-      "count": 6,
-      "delta_pct": 100.0,
+      "count": 5,
+      "delta_pct": 66.7,
       "direction": "rising"
     },
     {
       "week": "2025-W36",
       "count": 3,
-      "delta_pct": -50.0,
+      "delta_pct": -40.0,
       "direction": "fading"
     },
     {
@@ -1658,14 +1874,14 @@
     },
     {
       "week": "2026-W02",
-      "count": 6,
-      "delta_pct": 100.0,
+      "count": 5,
+      "delta_pct": 66.7,
       "direction": "rising"
     },
     {
       "week": "2026-W03",
       "count": 1,
-      "delta_pct": -83.3,
+      "delta_pct": -80.0,
       "direction": "fading"
     },
     {
@@ -1688,20 +1904,20 @@
     },
     {
       "week": "2026-W07",
-      "count": 7,
-      "delta_pct": 75.0,
+      "count": 6,
+      "delta_pct": 50.0,
       "direction": "rising"
     },
     {
       "week": "2026-W08",
-      "count": 7,
-      "delta_pct": 0.0,
-      "direction": "stable"
+      "count": 8,
+      "delta_pct": 33.3,
+      "direction": "rising"
     },
     {
       "week": "2026-W09",
       "count": 4,
-      "delta_pct": -42.9,
+      "delta_pct": -50.0,
       "direction": "fading"
     },
     {
@@ -1718,27 +1934,27 @@
     },
     {
       "week": "2026-W12",
-      "count": 6,
-      "delta_pct": 200.0,
+      "count": 5,
+      "delta_pct": 150.0,
       "direction": "rising"
     },
     {
       "week": "2026-W13",
+      "count": 6,
+      "delta_pct": 20.0,
+      "direction": "stable"
+    },
+    {
+      "week": "2026-W14",
       "count": 5,
       "delta_pct": -16.7,
       "direction": "stable"
     },
     {
-      "week": "2026-W14",
-      "count": 7,
-      "delta_pct": 40.0,
-      "direction": "rising"
-    },
-    {
       "week": "2026-W15",
       "count": 5,
-      "delta_pct": -28.6,
-      "direction": "fading"
+      "delta_pct": 0.0,
+      "direction": "stable"
     },
     {
       "week": "2026-W16",
@@ -1748,27 +1964,27 @@
     },
     {
       "week": "2026-W17",
-      "count": 2,
-      "delta_pct": -83.3,
+      "count": 4,
+      "delta_pct": -66.7,
       "direction": "fading"
     },
     {
       "week": "2026-W18",
       "count": 5,
-      "delta_pct": 150.0,
+      "delta_pct": 25.0,
       "direction": "rising"
     },
     {
       "week": "2026-W19",
-      "count": 8,
-      "delta_pct": 60.0,
+      "count": 7,
+      "delta_pct": 40.0,
       "direction": "rising"
     },
     {
       "week": "2026-W20",
       "count": 6,
-      "delta_pct": -25.0,
-      "direction": "fading"
+      "delta_pct": -14.3,
+      "direction": "stable"
     },
     {
       "week": "2026-W21",
@@ -1778,86 +1994,86 @@
     },
     {
       "week": "2026-W22",
-      "count": 8,
-      "delta_pct": 166.7,
+      "count": 5,
+      "delta_pct": 66.7,
       "direction": "rising"
     },
     {
       "week": "2026-W23",
-      "count": 6,
-      "delta_pct": -25.0,
-      "direction": "fading"
+      "count": 4,
+      "delta_pct": -20.0,
+      "direction": "stable"
     },
     {
       "week": "2026-W24",
-      "count": 10,
-      "delta_pct": 66.7,
+      "count": 9,
+      "delta_pct": 125.0,
       "direction": "rising"
     },
     {
       "week": "2026-W25",
       "count": 8,
-      "delta_pct": -20.0,
+      "delta_pct": -11.1,
       "direction": "stable"
     },
     {
       "week": "2026-W26",
-      "count": 8,
-      "delta_pct": 0.0,
-      "direction": "stable"
-    },
-    {
-      "week": "2026-W27",
-      "count": 6,
-      "delta_pct": -25.0,
+      "count": 5,
+      "delta_pct": -37.5,
       "direction": "fading"
     },
     {
-      "week": "2026-W28",
-      "count": 5,
-      "delta_pct": -16.7,
-      "direction": "stable"
-    },
-    {
-      "week": "2026-W29",
-      "count": 5,
-      "delta_pct": 0.0,
-      "direction": "stable"
-    },
-    {
-      "week": "2026-W30",
+      "week": "2026-W27",
       "count": 7,
       "delta_pct": 40.0,
       "direction": "rising"
     },
     {
+      "week": "2026-W28",
+      "count": 5,
+      "delta_pct": -28.6,
+      "direction": "fading"
+    },
+    {
+      "week": "2026-W29",
+      "count": 3,
+      "delta_pct": -40.0,
+      "direction": "fading"
+    },
+    {
+      "week": "2026-W30",
+      "count": 7,
+      "delta_pct": 133.3,
+      "direction": "rising"
+    },
+    {
       "week": "2026-W31",
-      "count": 13,
-      "delta_pct": 85.7,
+      "count": 12,
+      "delta_pct": 71.4,
       "direction": "rising"
     },
     {
       "week": "2026-W32",
-      "count": 11,
-      "delta_pct": -15.4,
-      "direction": "stable"
+      "count": 9,
+      "delta_pct": -25.0,
+      "direction": "fading"
     },
     {
       "week": "2026-W33",
-      "count": 8,
-      "delta_pct": -27.3,
+      "count": 7,
+      "delta_pct": -22.2,
       "direction": "fading"
     },
     {
       "week": "2026-W34",
-      "count": 6,
-      "delta_pct": -25.0,
+      "count": 5,
+      "delta_pct": -28.6,
       "direction": "fading"
     },
     {
       "week": "2026-W35",
       "count": 5,
-      "delta_pct": -16.7,
+      "delta_pct": 0.0,
       "direction": "stable"
     },
     {
@@ -1874,15 +2090,15 @@
     },
     {
       "week": "2026-W38",
-      "count": 6,
-      "delta_pct": -25.0,
+      "count": 5,
+      "delta_pct": -37.5,
       "direction": "fading"
     },
     {
       "week": "2026-W39",
       "count": 7,
-      "delta_pct": 16.7,
-      "direction": "stable"
+      "delta_pct": 40.0,
+      "direction": "rising"
     },
     {
       "week": "2026-W40",
@@ -1910,21 +2126,21 @@
     },
     {
       "week": "2026-W44",
-      "count": 7,
-      "delta_pct": 16.7,
+      "count": 5,
+      "delta_pct": -16.7,
       "direction": "stable"
     },
     {
       "week": "2026-W45",
-      "count": 11,
-      "delta_pct": 57.1,
+      "count": 12,
+      "delta_pct": 140.0,
       "direction": "rising"
     },
     {
       "week": "2026-W46",
       "count": 9,
-      "delta_pct": -18.2,
-      "direction": "stable"
+      "delta_pct": -25.0,
+      "direction": "fading"
     },
     {
       "week": "2026-W47",
@@ -1934,43 +2150,38 @@
     },
     {
       "week": "2026-W48",
-      "count": 18,
-      "delta_pct": -30.8,
+      "count": 19,
+      "delta_pct": -26.9,
       "direction": "fading"
     },
     {
       "week": "2026-W49",
-      "count": 21,
-      "delta_pct": 16.7,
+      "count": 18,
+      "delta_pct": -5.3,
       "direction": "stable"
     },
     {
       "week": "2026-W50",
-      "count": 56,
-      "delta_pct": 166.7,
+      "count": 60,
+      "delta_pct": 233.3,
       "direction": "rising"
     }
   ],
   "rising": [
     {
-      "name": "complaint",
+      "name": "company_mention",
       "type": "tag",
-      "delta": 100.0
+      "delta": 400.0
     },
     {
       "name": "praise",
       "type": "tag",
-      "delta": 100.0
+      "delta": 300.0
     },
     {
       "name": "question",
       "type": "tag",
       "delta": 100.0
-    },
-    {
-      "name": "company_mention",
-      "type": "tag",
-      "delta": 50.0
     }
   ],
   "fading": [
@@ -1980,5 +2191,5 @@
       "delta": -100.0
     }
   ],
-  "generated_at": "2026-12-10T13:45:41.564173"
+  "generated_at": "2026-12-11T09:20:01.815096"
 }
