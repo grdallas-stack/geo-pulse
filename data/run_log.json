@@ -1,15 +1,6 @@
 [
   {
     "run_type": "full",
-    "started_at": "2026-11-17T15:35:46.842445",
-    "completed_at": "2026-11-17T15:57:30.604621",
-    "status": "completed",
-    "new_posts": 2528,
-    "since_date": null,
-    "error": null
-  },
-  {
-    "run_type": "full",
     "started_at": "2026-11-18T00:38:03.863907",
     "completed_at": "2026-11-18T00:58:27.193653",
     "status": "completed",
@@ -896,6 +887,15 @@
     "completed_at": "2026-12-31T23:34:45.835629",
     "status": "completed",
     "new_posts": 2597,
+    "since_date": null,
+    "error": null
+  },
+  {
+    "run_type": "full",
+    "started_at": "2027-01-01T05:40:46.305132",
+    "completed_at": "2027-01-01T06:02:39.468304",
+    "status": "completed",
+    "new_posts": 2567,
     "since_date": null,
     "error": null
   }
